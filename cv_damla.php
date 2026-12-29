@@ -46,7 +46,6 @@ $conn->set_charset("utf8mb4");
 			padding-bottom: 5px;
 			margin-top: 25px;
 			font-size: 18px;
-			text-transform: uppercase;
 		}
 		ul {
 			line-height: 1.8;
@@ -98,7 +97,7 @@ $row = $result->fetch_object();
 	
 	
 
-    <h2>Eğitim</h2>
+    <h2>EĞİTİM</h2>
     <ul id="egitimListesi">
 		<?php
 			$SQL="SELECT * FROM egitim WHERE user_id=1";
@@ -109,7 +108,7 @@ $row = $result->fetch_object();
 		?>
     </ul>
 	
-	<h2>İş Tecrübesi</h2>
+	<h2>İŞ TECRÜBESİ</h2>
     <ul id="tecrubeListesi">
         <?php
 			$SQL = "SELECT * FROM tecrube WHERE user_id=1";
@@ -121,7 +120,7 @@ $row = $result->fetch_object();
     </ul>
 	
 	
-	<h2>Hobiler</h2>
+	<h2>HOBİLER</h2>
     <ul id="hobiListesi">
         <?php
 			$SQL="SELECT * FROM hobiler WHERE user_id=1";
@@ -133,7 +132,7 @@ $row = $result->fetch_object();
     </ul>
 	
 	
-	<h2>Bilgisayar Bilgisi</h2>
+	<h2>BİLGİSAYAR BİLGİSİ</h2>
     <ul id="bilgisayarListesi">
 		<?php
 			$SQL="SELECT * FROM bilgisayar_bilgisi WHERE user_id=1";
